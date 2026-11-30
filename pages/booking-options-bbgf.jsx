@@ -32,10 +32,10 @@ const BookingOptions = () => {
 
         <div className="event-info">
             <div class="info date">
-              <h2><span>THU</span>22 OCT</h2>
+              <h2><span>THU</span>31 DEC</h2>
             </div>
             <div class="info artists">
-              <h3><span>TENT <b>//</b> </span>AndreeA, Ervin, Jacob Trip</h3>
+              <h3><span>TENT <b>//</b> </span>AndreeA, Ervin H., Jacob Trip</h3>
               <h3><span>STUDIO <b>//</b> </span>42nd Avenue, Luca & Sol, Stckman</h3>
             </div>
         </div>
