@@ -36,7 +36,7 @@ const BookingOptions = () => {
             </div>
             <div class="info artists">
               <h3><span>TENT <b>//</b> </span>Daisy Brown, Miles Wonderfulsound</h3>
-              <h3><span>STUDIO <b>//</b> </span>Gabriel Rai b2b Patrick Rowe, CRAIG RICHARDS </h3>
+              <h3><span>STUDIO <b>//</b> </span>CRAIG RICHARDS, Gabriel Rai b2b Patrick Rowe</h3>
             </div>
         </div>
 
