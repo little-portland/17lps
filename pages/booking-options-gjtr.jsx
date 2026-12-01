@@ -35,7 +35,7 @@ const BookingOptions = () => {
             </div>
             <div class="info artists">
               <h3><span>TENT <b>//</b> </span>FUNKTONIO,  NATHAN COLINET</h3>
-              <h3><span>STUDIO <b>//</b> </span>BAS IBELLINI </h3>
+              <h3><span>STUDIO <b>//</b> </span>Bas Ibellini & Friends </h3>
             </div>
         </div>
 
