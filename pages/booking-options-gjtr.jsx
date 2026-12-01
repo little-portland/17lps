@@ -31,17 +31,17 @@ const BookingOptions = () => {
         
         <div className="event-info">
            <div class="info date">
-              <h2><span>SAT</span>27 NOV</h2>
+              <h2><span>SAT</span>19 DEC</h2>
             </div>
             <div class="info artists">
-              <h3><span>TENT <b>//</b> </span>BABYBASS, TONY SERBAN</h3>
-              <h3><span>STUDIO <b>//</b> </span>Brain Control, LOS TOPPERS</h3>
+              <h3><span>TENT <b>//</b> </span>TBC</h3>
+              <h3><span>STUDIO <b>//</b> </span>LUTHER VINE, PASH/h3>
             </div>
         </div>
 
         <div className="button-wrapper new-button-wrapper mobile-only">
           <Button classes="events-button ticketNew" btnType="hollow">
-            <a href="https://sevn.ly/xbrXbNkm" target="_blank">
+            <a href="https://sevn.ly/xAFL4zlp" target="_blank">
               CLUB ENTRY [10PM]
             </a>
           </Button>
@@ -49,7 +49,7 @@ const BookingOptions = () => {
         
         <div className="button-wrapper new-button-wrapper desktop-only">
           <Button classes="events-button ticketNew" btnType="hollow">
-            <a href="https://sevn.ly/xbrXbNkm" target="_blank">
+            <a href="https://sevn.ly/xAFL4zlp" target="_blank">
               CLUB ENTRY [10PM]
             </a>
           </Button>
