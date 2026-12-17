@@ -1,4 +1,5 @@
 import React from "react";
+import { useRouter } from "next/router";
 
 import Button from "../Button";
 
@@ -9,6 +10,7 @@ import { MobileButtonWrapper } from "./styles";
 import { useUI } from "@components/UX/context";
 
 const MobileButtons = () => {
+  const { pathname } = useRouter();
   const {
     displayLineup,
     closeLineup,
@@ -36,7 +38,12 @@ const MobileButtons = () => {
         </a>
       </div>
 
-      <div style={{ display: "flex", justifyContent: "flex-end" }}>
+      <div
+        style={{
+          display: "flex",
+          justifyContent: pathname === "/" ? "center" : "flex-end",
+        }}
+      >
         <a onClick={openHire}>
           <Button btnType="solid">Hire</Button>
         </a>
