@@ -1,3 +1,4 @@
+import { residents } from "@components/ResidentsIncorporated/details";
 import React from "react";
 import Head from "next/head";
 import HoverImageLink from "@components/HoverImageLink";
@@ -212,15 +213,15 @@ const Layout: React.FC<IProps> = ({
         email={eatItem.eMail}
         phone={eatItem.phoneNumber}
         link={{
-          target: "/bookings",
+          target: residents.booking,
           title: "reservations",
         }}
         link2={{
-          target: "/menu",
+          target: residents.menu,
           title: "menu",
         }}
         link3={{
-          target: "https://www.instagram.com/thetentattheendoftheuniverse/",
+          target: residents.instagram,
           title: "Instagram",
         }}
         link4={{
@@ -245,29 +246,23 @@ const Layout: React.FC<IProps> = ({
             />
           </div>
 
-          <div className="box-1 box schedule-box open">
-            <h3>Open Thursdays to Saturdays</h3>
-          </div>
-
           <div className="box-1 box schedule-box">
             <h4>Nightly Schedule</h4>
 
-            <div className="schedule-container">
-              <p className="details">
-                <span>Chef&apos;s Studio</span>
-                <small>20:00</small>
-              </p>
-
-              <p className="details">
-                <span>Dinner in The Tent</span>
-                <small>20:30</small>
-              </p>
-
-              <p className="details club-open">
-                <span>Club Opens</span>
-                <small>22:00</small>
-              </p>
-            </div>
+            <dl className="nightly-schedule">
+              <div>
+                <dt>OPEN</dt>
+                <dd>Thu to Sat</dd>
+              </div>
+              <div>
+                <dt>DINNER &amp; TUNES</dt>
+                <dd>From 20:00</dd>
+              </div>
+              <div>
+                <dt>CLUB OPENS</dt>
+                <dd>22:00</dd>
+              </div>
+            </dl>
           </div>
 
           <div className="box">
@@ -291,90 +286,64 @@ const Layout: React.FC<IProps> = ({
           </div>
 
           <div className="box-1 box override-boxx food-box">
-            <PopupImage
-              src="/images/the_tent_new_logo.png"
-              alt="The Tent"
-            />
+            <PopupImage src={residents.logo} alt="Residents Incorporated" />
 
             <p>
-              In a floating tent, lost in space, futurist menus set the stage for
-              a sensorial experience as dinner seamlessly transitions into our
-              hypnotic after-dark mode - a cosmic journey.
+              Our menu is futurist, reflecting a world where food adapts to
+              survival, mood, and culture in the face of transhuman change and
+              environmental uncertainty.
             </p>
 
             <ul>
               <li className="info">£65pp Set Dinner</li>
               <li className="info">Futurist Menu</li>
-              <li className="info">8:30pm Start</li>
+              <li className="info">8pm Start</li>
               <li className="info">Club Access Included</li>
             </ul>
 
             <p className="links">
-              <a
-                target="_blank"
-                rel="noreferrer"
-                href="https://www.sevenrooms.com/reservations/littleportland?default_date=2025-03-06&default_time=21:00&default_party_size=5"
-              >
+              <a href={residents.booking} target="_blank" rel="noreferrer">
                 [BOOK]
               </a>{" "}
-              <a
-                href="https://www.little-portland.com/menu"
-                target="_blank"
-                rel="noreferrer"
-              >
+              <a href={residents.menu} target="_blank" rel="noreferrer">
                 [MENU]
               </a>{" "}
               <a
                 className="explore-link"
-                href="https://www.little-portland.com/thetent"
+                href={residents.page}
                 target="_blank"
                 rel="noreferrer"
               >
-                [EXPLORE THE TENT]
+                [EXPLORE RESIDENTS INCORPORATED]
               </a>
             </p>
           </div>
 
-          <div className="box-3 box chef-studio food-box">
-            <PopupImage
-              src="/images/cs_logo_eat_pop_up.png"
-              alt="Chef's Studio"
+          <div className="box-3 box food-box">
+            <div
+              className="studio-prelude-logo"
+              role="img"
+              aria-label="Studio Prelude — Dinner & Tunes. Where the heads dine."
             />
 
             <p>
-              Chef’s Studio is an intimate and futuristic space beneath The Tent
-              – the table of choice for those in the know.
+              Beneath The Tent, Studio Prelude brings dinner and tunes together
+              around one intimate table.
             </p>
 
             <ul>
-              <li className="info">£65pp Set Dinner</li>
-              <li className="info">Futurist Menu</li>
-              <li className="info">6-12 PAX</li>
-              <li className="info">8pm Start</li>
+              <li className="info">Up to 12 guests</li>
             </ul>
 
             <p className="links">
-              <a
-                target="_blank"
-                rel="noreferrer"
-                href="https://www.sevenrooms.com/reservations/littleportland?default_date=YYYY-MM-DD&default_time=21:00&default_party_size=5"
-              >
-                [BOOK]
-              </a>{" "}
-              <a
-                href="https://www.little-portland.com/menu"
-                target="_blank"
-                rel="noreferrer"
-              >
-                [MENU]
-              </a>{" "}
+              <a href="mailto:eat@little-portland.com">[BOOK]</a>{" "}
               <a
                 className="explore-link"
-                href="https://www.little-portland.com/chefstudio"
+                href="/studioprelude"
                 target="_blank"
                 rel="noreferrer"
               >
-                [EXPLORE CHEF&apos;S STUDIO]
+                [EXPLORE STUDIO PRELUDE]
               </a>
             </p>
           </div>

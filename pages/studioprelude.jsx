@@ -127,12 +127,12 @@ const Menu = ({ menuImage }) => {
             }`}
         </style>
 
-        <title>17 Little Portland Street - Chef's Studio</title>
+        <title>17 Little Portland Street - Studio Prelude</title>
       </Head>
       
          <div className="nocturn override">
-           <img className="override-logo" src="/images/chefstudio/studio-prelude-page-top.png" alt="Chef's Studio" width="100%" />
-           <img src="/images/chefstudio/studio-prelude-page-bottom.png" alt="Chef's Studio" width="100%" />
+           <img className="override-logo" src="/images/chefstudio/studio-prelude-page-top.png" alt="Studio Prelude — Dinner &amp; Tunes. Where the heads dine. Red-lit booth beneath a wall of record sleeves." width="100%" />
+           <img src="/images/chefstudio/studio-prelude-page-bottom.png" alt="Studio Prelude is an intimate dining space beneath The Tent for up to 12 guests." width="100%" />
 
          <div className="override-buttons-wrapper">
              <a href="mailto:eat@little-portland.com" class="override-button">BOOK STUDIO PRELUDE</a>
@@ -142,31 +142,31 @@ const Menu = ({ menuImage }) => {
          <div className="nocturn-wider-section override-logo">
            <div className="image-row">
               <div className="image-column">
-                <img src="/images/chefstudio/chefstudio07.jpg" />
-                <img src="/images/chefstudio/chefstudio08.jpg" />
+                <img src="/images/chefstudio/chefstudio07.jpg" alt="Red-lit stairs leading down to Studio Prelude" />
+                <img src="/images/chefstudio/chefstudio08.jpg" alt="Close-up of a recessed speaker" />
 
               </div>
              <div className="image-column">
-                <img src="/images/chefstudio/chefstudio10.jpg" />
-                <img src="/images/chefstudio/chefstudio11.jpg" />
+                <img src="/images/chefstudio/chefstudio10.jpg" alt="Glowing globe lamps along a red banquette" />
+                <img src="/images/chefstudio/chefstudio11.jpg" alt="Studio Prelude dining table beneath two speakers" />
               </div>
            </div>
           </div>
 
          <div className="nocturn override poem">
-           <img src="/images/chefstudio/studio-prelude-poem.png" alt="Chef's Studio" width="100%" />
+           <img src="/images/chefstudio/studio-prelude-poem.png" alt="In the belly of LPS there waits another table. Drift through the portal and enter Studio Prelude’s fable." width="100%" />
          </div>
 
          <div className="nocturn-wider-section override-logo bottom-grid">
            <div className="image-row">
               <div className="image-column">
-                <img src="/images/chefstudio/chefstudio12.jpg" />
-                <img src="/images/chefstudio/chefstudio14.jpg" />
+                <img src="/images/chefstudio/chefstudio12.jpg" alt="Equipment behind a red-lit metal grille" />
+                <img src="/images/chefstudio/chefstudio14.jpg" alt="Projected light on the wall above the curved seating" />
 
               </div>
              <div className="image-column">
-                <img src="/images/chefstudio/chefstudio09.jpg" />
-                <img src="/images/chefstudio/chefstudio13.jpg" />
+                <img src="/images/chefstudio/chefstudio09.jpg" alt="Three small screens in a blue-lit wall" />
+                <img src="/images/chefstudio/chefstudio13.jpg" alt="Reflections in a circular window" />
               </div>
            </div>
           </div>

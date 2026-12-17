@@ -19,7 +19,17 @@ const getPreloaderBackground = (path: string) => {
   return "#e7b4c6";
 };
 
-export default function MyApp({ Component, pageProps, router }: AppProps) {
+const isResidentsPage = (pathname: string) =>
+  pathname === "/residents-incorporated" || pathname === "/residents-incorporated/menu";
+
+export default function MyApp(props: AppProps) {
+  const { Component, pageProps, router } = props;
+  if (isResidentsPage(router.pathname)) return <Component {...pageProps} />;
+
+  return <LittlePortlandApp {...props} />;
+}
+
+function LittlePortlandApp({ Component, pageProps, router }: AppProps) {
   const { global } = pageProps;
 
   const [preloaderVisible, setPreloaderVisible] = useState(true);
@@ -176,6 +186,8 @@ export default function MyApp({ Component, pageProps, router }: AppProps) {
 
 MyApp.getInitialProps = async (appContext: AppContext) => {
   const appProps = await App.getInitialProps(appContext);
+
+  if (isResidentsPage(appContext.router.pathname)) return appProps;
 
   const globalData = await useFetchContent(`
     {

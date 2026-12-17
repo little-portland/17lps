@@ -143,6 +143,7 @@ html, body {
 
 .scene-filter svg g[data-id="events"],
 .scene-filter svg g[data-id="eat"],
+.scene-filter svg #eat-link,
 .scene-filter svg g[data-id="hire"],
 .scene-filter svg g[data-id="dance"] {
   opacity: 0 !important;
@@ -219,14 +220,6 @@ html, body {
 .scene-nav a:hover {
   opacity: 0.5;
   transform: translateY(-2px);
-}
-
-/* =========================================================
-   DISABLE EAT MENU LINK
-========================================================= */
-#eat, #eat-link {
-  display: none !important;
-  pointer-events: none !important;
 }
 
 /* =========================================================
@@ -797,6 +790,56 @@ html, body {
     margin-bottom: 1rem!important;
 }
 
+.eat-modal .nightly-schedule {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  text-align: center;
+  line-height: 1.2;
+  font-size: 1rem;
+}
+
+.eat-modal .nightly-schedule dd {
+  margin-top: 4px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 767px) {
+  .eat-modal .nightly-schedule dt {
+    font-size: .8rem;
+    text-wrap: balance;
+  }
+
+  .eat-modal .nightly-schedule dd {
+    font-size: clamp(.625rem, 3.2vw, 1.1rem);
+  }
+}
+
+@media (max-width: 360px) {
+  .eat-modal .schedule-box {
+    margin-inline: -8px;
+    padding-inline: 6px;
+  }
+
+  .eat-modal .nightly-schedule {
+    column-gap: 6px;
+  }
+}
+
+@media (max-width: 600px) and (max-height: 700px) {
+  /* The close button sits 44px above the scrollable content. */
+  .eat-modal {
+    height: 100dvh !important;
+    padding: 52px 0 12px;
+  }
+
+  .eat-modal .eat-note {
+    max-height: min(400px, calc(100vh - 216px));
+    max-height: min(400px, calc(100dvh - 216px));
+    margin-bottom: 0 !important;
+  }
+}
+
 .schedule-box .schedule-container {
     display: grid;
 } 
@@ -1171,6 +1214,24 @@ html, body {
 
 .eat-modal button svg, .dance-modal button svg {
   filter: brightness(0);
+}
+
+.eat-modal .studio-prelude-logo {
+  /* Show the title and tagline above the venue photograph. */
+  aspect-ratio: 874 / 420;
+  background: url('/images/chefstudio/studio-prelude-page-top.png') top center / 100% auto no-repeat;
+  margin-bottom: 20px;
+}
+
+.eat-modal .double-btn {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+}
+
+.eat-modal .double-btn > * {
+  display: flex;
+  line-height: normal;
 }
 
 .eat-modal .btn-wrapper-border button {

@@ -1,5 +1,7 @@
 import React from "react";
 import Head from "next/head";
+import { residents } from "@components/ResidentsIncorporated/details";
+import banner from "../styles/TentAnnouncement.module.css";
 import Image from "next/image";
 import HoverImageLink from "@components/HoverImageLink"; // adjust path if your structure differs
 import ManualSlideshow from "@components/UX/ManualSlideshow"; // adjust path if different
@@ -269,6 +271,15 @@ const Menu = ({ menuImage }) => {
 
         <title>The Tent</title>
       </Head>
+
+      <a className={banner.announcement} href={residents.page}>
+        <span>
+          The Tent is now <strong>Residents Incorporated</strong>. Explore the restaurant.
+        </span>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M1 8h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      </a>
       
          <div className="nocturn override">
            <img className="override-logo" src="/images/thetent/the_tent_page_logo.png" alt="The Tent" width="100%" />
