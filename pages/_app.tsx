@@ -24,9 +24,18 @@ const isResidentsPage = (pathname: string) =>
 
 export default function MyApp(props: AppProps) {
   const { Component, pageProps, router } = props;
-  if (isResidentsPage(router.pathname)) return <Component {...pageProps} />;
+  const residentsPage = isResidentsPage(router.pathname);
+  const favicon = pageProps.global?.favicon?.url || "/favicon.ico";
 
-  return <LittlePortlandApp {...props} />;
+  return (
+    <>
+      <Head>
+        <link rel="shortcut icon" type="image/png" href={favicon} />
+        {residentsPage && <link rel="apple-touch-icon" href={favicon} />}
+      </Head>
+      {residentsPage ? <Component {...pageProps} /> : <LittlePortlandApp {...props} />}
+    </>
+  );
 }
 
 function LittlePortlandApp({ Component, pageProps, router }: AppProps) {
@@ -138,11 +147,6 @@ function LittlePortlandApp({ Component, pageProps, router }: AppProps) {
     <ContextProvider>
       <ManagedUIContext>
         <Head>
-          <link
-            rel="shortcut icon"
-            type="image/png"
-            href={global?.favicon?.url || "/favicon.ico"}
-          />
           <title>{global?.title || "17 Little Portland Street"}</title>
         </Head>
 
@@ -186,8 +190,6 @@ function LittlePortlandApp({ Component, pageProps, router }: AppProps) {
 
 MyApp.getInitialProps = async (appContext: AppContext) => {
   const appProps = await App.getInitialProps(appContext);
-
-  if (isResidentsPage(appContext.router.pathname)) return appProps;
 
   const globalData = await useFetchContent(`
     {
