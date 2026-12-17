@@ -112,16 +112,11 @@ const Modal: FC<SidebarProps> = ({
                     </a>
                   </Link>
                   {link4.onClick ? (
-                    <button
-                      className="right-btn"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        link4.onClick?.();
-                      }}
-                      style={{ all: "unset", cursor: "pointer" }}
-                    >
-                      <Button btnType="solid">{link4.title}</Button>
-                    </button>
+                    <span className="right-btn">
+                      <Button btnType="solid" onClick={link4.onClick}>
+                        {link4.title}
+                      </Button>
+                    </span>
                   ) : (
                     <Link href={link4.target || "#"}>
                       <a className="right-btn" target="_blank" rel="noreferrer noopener">
@@ -144,7 +139,7 @@ const Modal: FC<SidebarProps> = ({
               {phone &&
                 (isMobile ? (
                   <div className="btn-wrapper-border" >
-                  <a className="right-btn" href={`tel:+${phone.replace(/\s/g, "")}`}>
+                  <a className="right-btn" href={`tel:+${phone.replace(/\D/g, "")}`}>
                     <Button btnType="hollow">call</Button>
                   </a>
                  </div>

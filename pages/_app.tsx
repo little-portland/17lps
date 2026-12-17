@@ -19,7 +19,26 @@ const getPreloaderBackground = (path: string) => {
   return "#e7b4c6";
 };
 
-export default function MyApp({ Component, pageProps, router }: AppProps) {
+const isResidentsPage = (pathname: string) =>
+  pathname === "/residents-incorporated" || pathname === "/residents-incorporated/menu";
+
+export default function MyApp(props: AppProps) {
+  const { Component, pageProps, router } = props;
+  const residentsPage = isResidentsPage(router.pathname);
+  const favicon = pageProps.global?.favicon?.url || "/favicon.ico";
+
+  return (
+    <>
+      <Head>
+        <link rel="shortcut icon" type="image/png" href={favicon} />
+        {residentsPage && <link rel="apple-touch-icon" href={favicon} />}
+      </Head>
+      {residentsPage ? <Component {...pageProps} /> : <LittlePortlandApp {...props} />}
+    </>
+  );
+}
+
+function LittlePortlandApp({ Component, pageProps, router }: AppProps) {
   const { global } = pageProps;
 
   const [preloaderVisible, setPreloaderVisible] = useState(true);
@@ -128,11 +147,6 @@ export default function MyApp({ Component, pageProps, router }: AppProps) {
     <ContextProvider>
       <ManagedUIContext>
         <Head>
-          <link
-            rel="shortcut icon"
-            type="image/png"
-            href={global?.favicon?.url || "/favicon.ico"}
-          />
           <title>{global?.title || "17 Little Portland Street"}</title>
         </Head>
 

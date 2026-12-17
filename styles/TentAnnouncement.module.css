@@ -1,0 +1,34 @@
+.announcement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 16px;
+  background-color: #3dcfd6;
+  color: #000;
+  font: 400 16px/22px Helvetica, Arial, sans-serif;
+  text-align: center;
+  text-wrap: balance;
+  text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.announcement strong {
+  font-weight: 700;
+}
+
+.announcement svg {
+  flex: none;
+}
+
+.announcement:hover,
+.announcement:focus-visible {
+  background-color: #33bcc4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement {
+    transition: none;
+  }
+}
