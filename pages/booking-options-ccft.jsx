@@ -36,7 +36,7 @@ const BookingOptions = () => {
             </div>
             <div class="info artists">
               <h3><span>TENT <b>//</b> </span>THE MUSHROOM EXPLORER, THEO G</h3>
-              <h3><span>STUDIO <b>//</b> </span>Bear , Julie Marghilano, Kate08</h3>
+              <h3><span>STUDIO <b>//</b> </span>Inner Zone, Julie Marghilano, Rube</h3>
             </div>
         </div>
 
