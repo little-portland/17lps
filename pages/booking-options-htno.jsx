@@ -26,22 +26,22 @@ const BookingOptions = () => {
     </Head>
 
       <div id="bookingOptions">
-        <h1 className="event-name desktop-only day-category"><span className="day">Saturday</span> Disco3000</h1> 
-        <h1 className="event-name mobile-only cat"><span className="cat-day">Saturday</span> Disco3000</h1>
+        <h1 className="event-name desktop-only day-category"><span className="day">NEXT DOOR RECORDS</span> Presents</h1> 
+        <h1 className="event-name mobile-only cat"><span className="cat-day">NEXT DOOR RECORDS</span> Presents</h1>
         
         <div className="event-info">
            <div class="info date">
-              <h2><span>SAT</span>21 Nov</h2>
+              <h2><span>SAT</span>23 Jan</h2>
             </div>
             <div class="info artists">
-              <h3><span>TENT <b>//</b> </span>Jelly Records, Studio Batsumi b2b Cameron Cullen</h3>
-              <h3><span>STUDIO <b>//</b> </span>Aiste Regina B2B Donatas CHIPAK, HARRI PEPPER</h3>
+              <h3><span>TENT <b>//</b> </span>DENNY KEM, MR SHIVER</h3>
+              <h3><span>STUDIO <b>//</b> </span>GIDEON JACKSON, NEXT DOOR RECORDS</h3>
             </div>
         </div>
 
         <div className="button-wrapper new-button-wrapper mobile-only">
           <Button classes="events-button ticketNew" btnType="hollow">
-            <a href="https://sevn.ly/xL6JypTi" target="_blank">
+            <a href="https://sevn.ly/xhvlLsYq" target="_blank">
               CLUB ENTRY [10PM]
             </a>
           </Button>
@@ -49,7 +49,7 @@ const BookingOptions = () => {
         
         <div className="button-wrapper new-button-wrapper desktop-only">
           <Button classes="events-button ticketNew" btnType="hollow">
-            <a href="https://sevn.ly/xL6JypTi" target="_blank">
+            <a href="https://sevn.ly/xhvlLsYq" target="_blank">
               CLUB ENTRY [10PM]
             </a>
           </Button>
