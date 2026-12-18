@@ -10,10 +10,10 @@ import Button from "@components/UX/Button";
 
 const BookingOptions = () => {
   useEffect(() => {
-    document.body.classList.add("thursday");
+    document.body.classList.add("saturday");
 
     return () => {
-      document.body.classList.remove("thursday"); 
+      document.body.classList.remove("saturday");
     };
   }, []);
 
@@ -26,31 +26,30 @@ const BookingOptions = () => {
     </Head>
 
       <div id="bookingOptions">
-        <h1 className="event-name desktop-only day-category"><span className="day">HOURS LONDON</span> Presents</h1>
+        <h1 className="event-name desktop-only day-category"><span className="day">NEXT DOOR RECORDS</span> Presents</h1> 
+        <h1 className="event-name mobile-only cat"><span className="cat-day">NEXT DOOR RECORDS</span> Presents</h1>
         
-        <h1 className="event-name mobile-only cat"><span className="cat-day">HOURS LONDON</span> Presents</h1>
-
         <div className="event-info">
-            <div class="info date">
-              <h2><span>THU</span>27 Aug</h2>
+           <div class="info date">
+              <h2><span>SAT</span>23 Jan</h2>
             </div>
             <div class="info artists">
-              <h3><span>TENT <b>//</b> </span>Grego, Katia</h3>
-              <h3><span>STUDIO <b>//</b> </span>DAN ANDREI, SEMOA</h3>
+              <h3><span>TENT <b>//</b> </span>DENNY KEM, MR SHIVER</h3>
+              <h3><span>STUDIO <b>//</b> </span>GIDEON JACKSON, NEXT DOOR RECORDS</h3>
             </div>
         </div>
 
         <div className="button-wrapper new-button-wrapper mobile-only">
           <Button classes="events-button ticketNew" btnType="hollow">
-            <a href="https://sevn.ly/xWUUUhw2" target="_blank">
+            <a href="https://sevn.ly/xUHsjOuv" target="_blank">
               CLUB ENTRY [10PM]
             </a>
           </Button>
         </div>
-
+        
         <div className="button-wrapper new-button-wrapper desktop-only">
           <Button classes="events-button ticketNew" btnType="hollow">
-            <a href="https://sevn.ly/xWUUUhw2" target="_blank">
+            <a href="https://sevn.ly/xUHsjOuv" target="_blank">
               CLUB ENTRY [10PM]
             </a>
           </Button>
