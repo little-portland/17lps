@@ -35,7 +35,7 @@ const BookingOptions = () => {
               <h2><span>THU</span>14 JAN</h2>
             </div>
             <div class="info artists">
-              <h3><span>TENT <b>//</b> </span>THE MUSHROOM EXPLORER, THEO G</h3>
+              <h3><span>TENT <b>//</b> </span>PLUR PROJECT</h3>
               <h3><span>STUDIO <b>//</b> </span>Marcelina Wick, Stella Fiore</h3>
             </div>
         </div>
