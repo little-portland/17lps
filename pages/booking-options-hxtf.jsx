@@ -34,7 +34,7 @@ const BookingOptions = () => {
               <h2><span>SAT</span>23 Jan</h2>
             </div>
             <div class="info artists">
-              <h3><span>TENT <b>//</b> </span>DENNY KEM, MR SHIVER</h3>
+              <h3><span>TENT <b>//</b> </span>Louis Ray, Marie Guyot</h3>
               <h3><span>STUDIO <b>//</b> </span>GIDEON JACKSON, NEXT DOOR RECORDS</h3>
             </div>
         </div>
