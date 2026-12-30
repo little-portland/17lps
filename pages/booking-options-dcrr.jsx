@@ -36,7 +36,7 @@ const BookingOptions = () => {
             </div>
             <div class="info artists">
               <h3><span>TENT <b>//</b> </span>Frankie Mami, Valentina Pahor</h3>
-              <h3><span>STUDIO <b>//</b> </span>Seb Odyssey, Serenda</h3>
+              <h3><span>STUDIO <b>//</b> </span>Bas Ibellini, Jonny Rock</h3>
             </div>
         </div>
 
